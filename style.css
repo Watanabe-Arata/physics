@@ -1,0 +1,15 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff; /* 薄い青の背景色 */
+    color: #333; /* 濃いグレーの文字色 */
+    text-align: center;
+    padding-top: 50px;
+}
+
+h1 {
+    color: #007bff; /* 青色の見出し */
+}
+
+p {
+    font-size: 1.2em;
+}
